@@ -1,33 +1,30 @@
-# Zeus BarberHouse — Project Documentation
+# Barber Starter Kit Premium
 
-Versi: 0.1.0  
-Status: Draft awal  
-Terakhir diperbarui: 6 November 2026
+A complete developer starter kit for building a branded barbershop website, online booking system and extended business-management modules.
 
-Dokumentasi ini menjadi baseline perencanaan dan pengembangan website serta management system Zeus BarberHouse.
+## Product scope
 
-## Daftar dokumen
+**Premium** includes all Core booking capabilities plus:
+- Membership and loyalty points.
+- Haircut/style inspiration catalog.
+- Career pages, vacancies and job applications.
+- Advanced business reporting where source data supports reliable metrics.
 
-- `docs/prd.md` — kebutuhan produk, pengguna, scope, dan business rules.
-- `docs/design.md` — arah UI/UX, sitemap, design system, dan state antarmuka.
-- `docs/technical.md` — stack, arsitektur, lingkungan, dan keputusan teknis.
-- `docs/database.md` — rancangan awal entitas, relasi, dan aturan integritas data.
-- `docs/api.md` — rancangan endpoint dan kontrak API awal.
-- `docs/ai_context.md` — konteks ringkas untuk AI coding assistant.
-- `todo.md` — tahapan pekerjaan dan backlog awal.
+Premium also includes all shared Core improvements maintained in [barber-starter-kit-basic](https://github.com/dhendisyafaa/barber-starter-kit-basic).
 
-## Cara membaca status informasi
+See [Product Scope](docs/product-scope.md), [Core synchronization rules](docs/core-sync.md) and [todo.md](todo.md).
 
-- **Confirmed**: sudah diputuskan atau disampaikan secara eksplisit.
-- **Proposed**: rekomendasi rancangan yang masih perlu persetujuan.
-- **TBD**: belum diketahui dan perlu dikonfirmasi.
-- **Assumption**: asumsi sementara untuk membantu perancangan; tidak boleh dianggap sebagai keputusan bisnis.
+## Project status
 
-## Prinsip dokumentasi
+This repository is being prepared for commercial distribution. It is **not yet declared buyer-ready**. All features and production-readiness claims must be verified.
 
-1. `prd.md` menjadi sumber utama kebutuhan dan aturan bisnis.
-2. `technical.md` menjadi sumber utama keputusan teknologi dan arsitektur.
-3. `database.md` menjadi sumber utama rancangan skema data.
-4. `api.md` menjadi sumber utama kontrak endpoint.
-5. Jika keputusan berubah, perbarui dokumen sumbernya dan dokumen lain yang terdampak.
-6. Jangan mengimplementasikan aturan bisnis berstatus TBD seolah-olah sudah disetujui klien.
+## Documentation
+- [Product scope](docs/product-scope.md)
+- [Core synchronization rules](docs/core-sync.md)
+- [AI agent instructions](docs/ai-agent-execution.md)
+- [Productization backlog](todo.md)
+
+Buyer setup, environment, database, deployment, API and troubleshooting docs will be completed under [Issue #14](https://github.com/dhendisyafaa/barber-starter-kit-premium/issues/14).
+
+## Development
+Read [AGENTS.md](AGENTS.md) before changing framework APIs. Use isolated local/test credentials and never run destructive commands against production data.
